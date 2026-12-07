@@ -1,0 +1,5 @@
+# Keep archived MATLAB sources byte-for-byte unchanged (CRLF or LF).
+matlab/original/** -text
+# Stable text files on both Windows and Linux.
+/.gitattributes text eol=lf
+/docs/ARCHIVED_MATLAB_SHA256.txt text eol=lf
