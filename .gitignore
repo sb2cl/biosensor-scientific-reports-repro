@@ -1,0 +1,17 @@
+# Do not publish experimental files before separate data-release approval
+*.mat
+*.xlsx
+*.xls
+*.h5
+*.hdf5
+private_data/
+private_inputs/
+outputs/private/
+outputs/private_preview/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
