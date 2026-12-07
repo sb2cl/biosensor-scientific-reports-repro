@@ -1,0 +1,37 @@
+cff-version: "1.2.0"
+message: "Please cite the version-specific Zenodo software archive once the v1.0.0 release has been published. Cite BioSensor Feature Studio separately if used."
+type: software
+title: "Model-guided tuning of transcriptional biosensor responses: reproducibility code"
+version: "1.0.0"
+abstract: "Reproducibility source code for the Scientific Reports study Model-guided tuning of transcriptional biosensor responses reveals trade-offs and limits of part transferability. Includes archived MATLAB scripts for calibrated FdeR and LuxR-pLux analysis, the frozen eleven-parameter FdeR mechanistic model and Bayesian inference workflow, plus Python scripts for reproducing experimental, posterior-predictive and supplementary figures from separately archived calibrated research data. The software archive does not include original experimental data or recalibrate raw plate-reader exports."
+authors:
+  - given-names: "Andrés"
+    family-names: "Arboleda-García"
+    orcid: "https://orcid.org/0000-0001-9647-9949"
+    affiliation: "Synthetic Biology and Biosystems Control Lab (SB2CL), Institute ai2, Universitat Politècnica de València"
+  - given-names: "Yadira"
+    family-names: "Boada"
+    orcid: "https://orcid.org/0000-0001-5677-2702"
+    affiliation: "Synthetic Biology and Biosystems Control Lab (SB2CL), Institute ai2, Universitat Politècnica de València"
+  - given-names: "Jesús"
+    family-names: "Picó"
+    orcid: "https://orcid.org/0000-0003-4144-3521"
+    affiliation: "Synthetic Biology and Biosystems Control Lab (SB2CL), Institute ai2, Universitat Politècnica de València"
+  - given-names: "Alejandro"
+    family-names: "Vignoni"
+    orcid: "https://orcid.org/0000-0001-9977-7132"
+    affiliation: "Synthetic Biology and Biosystems Control Lab (SB2CL), Institute ai2, Universitat Politècnica de València"
+repository-code: "https://github.com/sb2cl/biosensor-scientific-reports-repro"
+url: "https://github.com/sb2cl/biosensor-scientific-reports-repro"
+license: MIT
+keywords:
+  - synthetic biology
+  - transcriptional biosensors
+  - FdeR
+  - LuxR
+  - MATLAB
+  - Python
+  - dose-response curves
+  - variational Bayesian Monte Carlo
+  - posterior predictive checks
+  - reproducible research

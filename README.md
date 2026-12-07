@@ -5,7 +5,7 @@
 Authors of the article: Andrés Arboleda-García, Yadira Boada, Jesús Picó and Alejandro Vignoni.  
 Affiliation: Synthetic Biology and Biosystems Control Lab (SB2CL), Institute ai2, Universitat Politècnica de València.
 
-This repository is a **curated research-code package ready for author GitHub upload and scientific figure reproduction**. Its own GitHub name and Zenodo DOI are pending; it is not the separately released and DOI-archived [BioSensor Feature Studio v1.0.0](https://doi.org/10.5281/zenodo.23461067). The Studio has its own repository at https://github.com/sb2cl/biosensor-feature-studio/. The separate Python numerical-pipeline development repository is at https://github.com/sb2cl/biosensor-python-pipeline/.
+This repository is the **public, curated research-code package for scientific figure reproduction** at https://github.com/sb2cl/biosensor-scientific-reports-repro. Its planned first citation release is **v1.0.0**; the version-specific **Zenodo DOI is not yet assigned**. It is not the separately released and DOI-archived [BioSensor Feature Studio v1.0.0](https://doi.org/10.5281/zenodo.23461067). The Studio has its own repository at https://github.com/sb2cl/biosensor-feature-studio/. The separate Python numerical-pipeline development repository is at https://github.com/sb2cl/biosensor-python-pipeline/.
 
 The code package deliberately separates (i) frozen *original* MATLAB sources (untouched, hash recorded), (ii) newly authored MATLAB plotting wrappers and (iii) Python scripts to make Supplemental Information (SI) illustrations from the **original archived** parameter distribution and previously calibrated well data. **No VBMC refit is performed when generating plots.**
 
@@ -50,6 +50,11 @@ shaded min–max range is **not** a 95% credible interval.
 For the writing team, see
 [repository description and DOI placeholders](docs/WRITER_REPOSITORY_DESCRIPTION_WITH_DOI_PLACEHOLDERS.md).
 **Do not substitute the existing Feature Studio DOI as this code repository's DOI.**
+
+## Citation and forthcoming Zenodo archive
+
+The repository includes [`CITATION.cff`](CITATION.cff) for **release v1.0.0**, with creators in this approved order: **Andrés Arboleda-García; Yadira Boada; Jesús Picó; Alejandro Vignoni**. The MATLAB/Python code is MIT-licensed, © 2026 Universitat Politècnica de València. The GitHub source URL is confirmed; a **version-specific Zenodo DOI must be added after Zenodo archives the tagged release**. No DOI is preassigned in this file. The paper authors and code authors have been confirmed to coincide in this repository; BioSensor Feature Studio is a separate software release with its own authors and DOI.
+
 
 ## Reproduction objectives
 
